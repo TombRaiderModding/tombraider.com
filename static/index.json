@@ -2,6 +2,1115 @@
   "pageProps": {
     "articles": [
       {
+        "title": "Celebrating 30 years of Tomb Raider at Derby",
+        "slug": "celebrating-30-years-of-tomb-raider-at-derby",
+        "isLatestNews": true,
+        "isFeatured": true,
+        "shouldOnlyDisplayInAccount": false,
+        "category": {
+          "metadata": { "tags": [], "concepts": [] },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "x77ixfmkpoiv"
+              }
+            },
+            "id": "5FFz5iSwgZAtZhUE219Cz1",
+            "type": "Entry",
+            "createdAt": "2023-09-15T16:12:37.537Z",
+            "updatedAt": "2024-02-05T17:59:57.282Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 16,
+            "revision": 7,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "articleCategories"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": { "name": "Community", "slug": "community", "order": 45 }
+        },
+        "tags": [
+          {
+            "metadata": { "tags": [], "concepts": [] },
+            "sys": {
+              "space": {
+                "sys": {
+                  "type": "Link",
+                  "linkType": "Space",
+                  "id": "x77ixfmkpoiv"
+                }
+              },
+              "id": "2W4WzT9ACWi6ScZqDaoriB",
+              "type": "Entry",
+              "createdAt": "2023-09-15T19:43:58.112Z",
+              "updatedAt": "2023-09-15T19:43:58.112Z",
+              "environment": {
+                "sys": {
+                  "id": "master",
+                  "type": "Link",
+                  "linkType": "Environment"
+                }
+              },
+              "publishedVersion": 2,
+              "revision": 1,
+              "contentType": {
+                "sys": {
+                  "type": "Link",
+                  "linkType": "ContentType",
+                  "id": "articleTags"
+                }
+              },
+              "locale": "en-US"
+            },
+            "fields": {
+              "name": "Cosplay",
+              "category": {
+                "metadata": { "tags": [], "concepts": [] },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "x77ixfmkpoiv"
+                    }
+                  },
+                  "id": "5FFz5iSwgZAtZhUE219Cz1",
+                  "type": "Entry",
+                  "createdAt": "2023-09-15T16:12:37.537Z",
+                  "updatedAt": "2024-02-05T17:59:57.282Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 16,
+                  "revision": 7,
+                  "contentType": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "ContentType",
+                      "id": "articleCategories"
+                    }
+                  },
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "name": "Community",
+                  "slug": "community",
+                  "order": 45
+                }
+              }
+            }
+          },
+          {
+            "metadata": { "tags": [], "concepts": [] },
+            "sys": {
+              "space": {
+                "sys": {
+                  "type": "Link",
+                  "linkType": "Space",
+                  "id": "x77ixfmkpoiv"
+                }
+              },
+              "id": "38mRRP7cDLXzwhJF2dIdCc",
+              "type": "Entry",
+              "createdAt": "2023-09-15T16:13:19.571Z",
+              "updatedAt": "2023-09-15T16:13:19.571Z",
+              "environment": {
+                "sys": {
+                  "id": "master",
+                  "type": "Link",
+                  "linkType": "Environment"
+                }
+              },
+              "publishedVersion": 3,
+              "revision": 1,
+              "contentType": {
+                "sys": {
+                  "type": "Link",
+                  "linkType": "ContentType",
+                  "id": "articleTags"
+                }
+              },
+              "locale": "en-US"
+            },
+            "fields": {
+              "name": "Community Spotlight",
+              "category": {
+                "metadata": { "tags": [], "concepts": [] },
+                "sys": {
+                  "space": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "Space",
+                      "id": "x77ixfmkpoiv"
+                    }
+                  },
+                  "id": "5FFz5iSwgZAtZhUE219Cz1",
+                  "type": "Entry",
+                  "createdAt": "2023-09-15T16:12:37.537Z",
+                  "updatedAt": "2024-02-05T17:59:57.282Z",
+                  "environment": {
+                    "sys": {
+                      "id": "master",
+                      "type": "Link",
+                      "linkType": "Environment"
+                    }
+                  },
+                  "publishedVersion": 16,
+                  "revision": 7,
+                  "contentType": {
+                    "sys": {
+                      "type": "Link",
+                      "linkType": "ContentType",
+                      "id": "articleCategories"
+                    }
+                  },
+                  "locale": "en-US"
+                },
+                "fields": {
+                  "name": "Community",
+                  "slug": "community",
+                  "order": 45
+                }
+              }
+            }
+          },
+          {
+            "metadata": { "tags": [], "concepts": [] },
+            "sys": {
+              "space": {
+                "sys": {
+                  "type": "Link",
+                  "linkType": "Space",
+                  "id": "x77ixfmkpoiv"
+                }
+              },
+              "id": "5MKaKnwkyPFVCUHqCtQuSi",
+              "type": "Entry",
+              "createdAt": "2024-01-12T20:40:47.690Z",
+              "updatedAt": "2024-01-12T20:40:47.690Z",
+              "environment": {
+                "sys": {
+                  "id": "master",
+                  "type": "Link",
+                  "linkType": "Environment"
+                }
+              },
+              "publishedVersion": 3,
+              "revision": 1,
+              "contentType": {
+                "sys": {
+                  "type": "Link",
+                  "linkType": "ContentType",
+                  "id": "articleTags"
+                }
+              },
+              "locale": "en-US"
+            },
+            "fields": { "name": "Video Games" }
+          },
+          {
+            "metadata": { "tags": [], "concepts": [] },
+            "sys": {
+              "space": {
+                "sys": {
+                  "type": "Link",
+                  "linkType": "Space",
+                  "id": "x77ixfmkpoiv"
+                }
+              },
+              "id": "5Vi3RnBigsSI75NrS9DClO",
+              "type": "Entry",
+              "createdAt": "2026-06-02T21:41:01.648Z",
+              "updatedAt": "2026-06-02T21:46:42.101Z",
+              "environment": {
+                "sys": {
+                  "id": "master",
+                  "type": "Link",
+                  "linkType": "Environment"
+                }
+              },
+              "publishedVersion": 5,
+              "revision": 2,
+              "contentType": {
+                "sys": {
+                  "type": "Link",
+                  "linkType": "ContentType",
+                  "id": "articleTags"
+                }
+              },
+              "locale": "en-US"
+            },
+            "fields": { "name": "Tomb Raider: Legacy of Atlantis" }
+          }
+        ],
+        "headerImage": {
+          "metadata": { "tags": [], "concepts": [] },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "x77ixfmkpoiv"
+              }
+            },
+            "id": "3Bwl69Hbrxf8uz5Qvsca2h",
+            "type": "Asset",
+            "createdAt": "2026-12-09T19:48:50.374Z",
+            "updatedAt": "2026-12-09T19:48:50.374Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1,
+            "locale": "en-US"
+          },
+          "fields": {
+            "title": "TR30 Derby Recap Blog Header",
+            "file": {
+              "url": "//images.ctfassets.net/x77ixfmkpoiv/3Bwl69Hbrxf8uz5Qvsca2h/a201f7b48980b4e1d798179c17545ed3/TR30_Derby_Recap_Blog_Header.jpg",
+              "details": {
+                "size": 2320100,
+                "image": { "width": 1440, "height": 960 }
+              },
+              "fileName": "TR30 Derby Recap Blog Header.jpg",
+              "contentType": "image/png"
+            }
+          }
+        },
+        "socialMediaShareDescription": "Celebrating 30 years of Tomb Raider at Derby",
+        "body": {
+          "data": {},
+          "content": [
+            {
+              "data": {},
+              "content": [
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": "Thirty years of Tomb Raider brought us back to where it all began: Derby, UK!",
+                  "nodeType": "text"
+                }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {},
+              "content": [
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": "Organized by longtime community member Luke Earle and held at the Derby QUAD theatre, the Tomb Raider 30",
+                  "nodeType": "text"
+                },
+                {
+                  "data": {},
+                  "marks": [{ "type": "superscript" }],
+                  "value": "th",
+                  "nodeType": "text"
+                },
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": " Anniversary at Derby event brought together fans, creators, and developers from both Core Design and Crystal Dynamics, to look back on three decades of Tomb Raider.",
+                  "nodeType": "text"
+                }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {},
+              "content": [
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": "The day was filled with memorable conversations, familiar faces, and plenty of moments worth capturing, from incredible cosplayers bringing beloved characters like Winston to life to fans lining up for signings. It was wonderful to see the community sharing stories and connecting over fond memories of Tomb Raider and the many versions of Lara over thirty years.",
+                  "nodeType": "text"
+                }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {
+                "target": {
+                  "metadata": { "tags": [], "concepts": [] },
+                  "sys": {
+                    "space": {
+                      "sys": {
+                        "type": "Link",
+                        "linkType": "Space",
+                        "id": "x77ixfmkpoiv"
+                      }
+                    },
+                    "id": "5dJfCeB1q5IoLLLTKwcqF7",
+                    "type": "Asset",
+                    "createdAt": "2026-12-09T19:52:36.305Z",
+                    "updatedAt": "2026-12-09T19:52:36.305Z",
+                    "environment": {
+                      "sys": {
+                        "id": "master",
+                        "type": "Link",
+                        "linkType": "Environment"
+                      }
+                    },
+                    "publishedVersion": 2,
+                    "revision": 1,
+                    "locale": "en-US"
+                  },
+                  "fields": {
+                    "title": "TR30 Derby Recap 1",
+                    "file": {
+                      "url": "//images.ctfassets.net/x77ixfmkpoiv/5dJfCeB1q5IoLLLTKwcqF7/052f1c8f18659caa6a6ccaa3c4c03a24/TR30_Derby_Recap_1.jpg",
+                      "details": {
+                        "size": 7696702,
+                        "image": { "width": 3600, "height": 2400 }
+                      },
+                      "fileName": "TR30 Derby Recap 1.jpg",
+                      "contentType": "image/jpeg"
+                    }
+                  }
+                }
+              },
+              "content": [],
+              "nodeType": "embedded-asset-block"
+            },
+            {
+              "data": {},
+              "content": [
+                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {},
+              "content": [
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": "Attendees also heard from special guests during panels led by Meagan Marie. You can watch the panels below.",
+                  "nodeType": "text"
+                }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {
+                "target": {
+                  "metadata": { "tags": [], "concepts": [] },
+                  "sys": {
+                    "space": {
+                      "sys": {
+                        "type": "Link",
+                        "linkType": "Space",
+                        "id": "x77ixfmkpoiv"
+                      }
+                    },
+                    "id": "5tLWL8SCBG6IPW9rmptmJc",
+                    "type": "Entry",
+                    "createdAt": "2026-12-09T21:26:49.250Z",
+                    "updatedAt": "2026-12-09T21:26:49.250Z",
+                    "environment": {
+                      "sys": {
+                        "id": "master",
+                        "type": "Link",
+                        "linkType": "Environment"
+                      }
+                    },
+                    "publishedVersion": 3,
+                    "revision": 1,
+                    "contentType": {
+                      "sys": {
+                        "type": "Link",
+                        "linkType": "ContentType",
+                        "id": "embeddedHtml"
+                      }
+                    },
+                    "locale": "en-US"
+                  },
+                  "fields": {
+                    "contentfulName": "TR30 Voice Over Panel YouTube",
+                    "html": "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube-nocookie.com/embed/3ibgN0F-qwg?si=d1Ss7EUYg6fACqGk\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
+                  }
+                }
+              },
+              "content": [],
+              "nodeType": "embedded-entry-block"
+            },
+            {
+              "data": {},
+              "content": [
+                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {
+                "target": {
+                  "metadata": { "tags": [], "concepts": [] },
+                  "sys": {
+                    "space": {
+                      "sys": {
+                        "type": "Link",
+                        "linkType": "Space",
+                        "id": "x77ixfmkpoiv"
+                      }
+                    },
+                    "id": "6aw1Dm7IegwfWdu1sm3tGe",
+                    "type": "Entry",
+                    "createdAt": "2026-12-09T21:29:03.805Z",
+                    "updatedAt": "2026-12-09T21:29:03.805Z",
+                    "environment": {
+                      "sys": {
+                        "id": "master",
+                        "type": "Link",
+                        "linkType": "Environment"
+                      }
+                    },
+                    "publishedVersion": 3,
+                    "revision": 1,
+                    "contentType": {
+                      "sys": {
+                        "type": "Link",
+                        "linkType": "ContentType",
+                        "id": "embeddedHtml"
+                      }
+                    },
+                    "locale": "en-US"
+                  },
+                  "fields": {
+                    "contentfulName": "TR30 Legacy of Atlantis Panel",
+                    "html": "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube-nocookie.com/embed/BtRo6zNzM-0?si=xguA0O4m2N9ylNNM\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
+                  }
+                }
+              },
+              "content": [],
+              "nodeType": "embedded-entry-block"
+            },
+            {
+              "data": {},
+              "content": [
+                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {},
+              "content": [
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": "Bringing Lara Home",
+                  "nodeType": "text"
+                }
+              ],
+              "nodeType": "heading-3"
+            },
+            {
+              "data": {},
+              "content": [
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": "Luke also led the \"Bring Lara Croft Home: A Statue for Derby\" crowdfunding campaign, with Crystal Dynamics participating as a Lead Sponsor. The nine-foot statue was temporarily displayed at the Museum of Making during the anniversary weekend before moving to its permanent home at Derby Market Hall.",
+                  "nodeType": "text"
+                }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {},
+              "content": [
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": "Original Core Design level designer Heather Stevens unveiled the statue alongside Councilor Nadine Peatfield, Leader of Derby City Council, welcoming Lara home to the city where her story began.",
+                  "nodeType": "text"
+                }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {},
+              "content": [
+                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {
+                "target": {
+                  "metadata": { "tags": [], "concepts": [] },
+                  "sys": {
+                    "space": {
+                      "sys": {
+                        "type": "Link",
+                        "linkType": "Space",
+                        "id": "x77ixfmkpoiv"
+                      }
+                    },
+                    "id": "3AlIwiFyZts81gXItKws2m",
+                    "type": "Asset",
+                    "createdAt": "2026-12-09T19:52:36.314Z",
+                    "updatedAt": "2026-12-09T19:52:36.314Z",
+                    "environment": {
+                      "sys": {
+                        "id": "master",
+                        "type": "Link",
+                        "linkType": "Environment"
+                      }
+                    },
+                    "publishedVersion": 2,
+                    "revision": 1,
+                    "locale": "en-US"
+                  },
+                  "fields": {
+                    "title": "TR30 Derby Recap 2",
+                    "file": {
+                      "url": "//images.ctfassets.net/x77ixfmkpoiv/3AlIwiFyZts81gXItKws2m/fcb87fcc53f26bb7d421033f7194d7ff/TR30_Derby_Recap_2.jpg",
+                      "details": {
+                        "size": 1707771,
+                        "image": { "width": 3537, "height": 2252 }
+                      },
+                      "fileName": "TR30 Derby Recap 2.jpg",
+                      "contentType": "image/jpeg"
+                    }
+                  }
+                }
+              },
+              "content": [],
+              "nodeType": "embedded-asset-block"
+            },
+            {
+              "data": {},
+              "content": [
+                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {},
+              "content": [
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": "Visitors of Derby can also see ",
+                  "nodeType": "text"
+                },
+                {
+                  "data": {
+                    "uri": "https://derbymuseums.org/event/lara-croft-30-years-on-from-derby-to-global-icon"
+                  },
+                  "content": [
+                    {
+                      "data": {},
+                      "marks": [],
+                      "value": "Lara Croft: 30 Years On – From Derby to Global Icon",
+                      "nodeType": "text"
+                    }
+                  ],
+                  "nodeType": "hyperlink"
+                },
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": " at Pickford's House. Crystal Dynamics contributed to the exhibition, which takes fans through Tomb Raider's history with memorabilia, collectibles, and interactive displays. After more than 10,000 visitors, the ",
+                  "nodeType": "text"
+                },
+                {
+                  "data": {
+                    "uri": "https://derbymuseums.org/news/record-breaking-success-prompts-museum-to-extend-derbys-tomb-raider-exhibition"
+                  },
+                  "content": [
+                    {
+                      "data": {},
+                      "marks": [],
+                      "value": "exhibit has been extended through July 31, 2027",
+                      "nodeType": "text"
+                    }
+                  ],
+                  "nodeType": "hyperlink"
+                },
+                { "data": {}, "marks": [], "value": "!", "nodeType": "text" }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {},
+              "content": [
+                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {
+                "target": {
+                  "metadata": { "tags": [], "concepts": [] },
+                  "sys": {
+                    "space": {
+                      "sys": {
+                        "type": "Link",
+                        "linkType": "Space",
+                        "id": "x77ixfmkpoiv"
+                      }
+                    },
+                    "id": "2AMdSFqeCao1vkhtHwXtGQ",
+                    "type": "Asset",
+                    "createdAt": "2026-12-09T19:52:36.311Z",
+                    "updatedAt": "2026-12-09T19:52:36.311Z",
+                    "environment": {
+                      "sys": {
+                        "id": "master",
+                        "type": "Link",
+                        "linkType": "Environment"
+                      }
+                    },
+                    "publishedVersion": 2,
+                    "revision": 1,
+                    "locale": "en-US"
+                  },
+                  "fields": {
+                    "title": "TR30 Derby Recap 3",
+                    "file": {
+                      "url": "//images.ctfassets.net/x77ixfmkpoiv/2AMdSFqeCao1vkhtHwXtGQ/2deeee4c50391e9a177a67b2d6e3a0fd/TR30_Derby_Recap_3.jpg",
+                      "details": {
+                        "size": 6356853,
+                        "image": { "width": 3600, "height": 2400 }
+                      },
+                      "fileName": "TR30 Derby Recap 3.jpg",
+                      "contentType": "image/jpeg"
+                    }
+                  }
+                }
+              },
+              "content": [],
+              "nodeType": "embedded-asset-block"
+            },
+            {
+              "data": {},
+              "content": [
+                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {},
+              "content": [
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": "Created with the Community",
+                  "nodeType": "text"
+                }
+              ],
+              "nodeType": "heading-3"
+            },
+            {
+              "data": {},
+              "content": [
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": "TR30 also gave us another opportunity to collaborate directly with talented members of the Tomb Raider community. The ",
+                  "nodeType": "text"
+                },
+                {
+                  "data": {
+                    "uri": "https://youtu.be/dS_he2Cp8FM?si=PRT9XFha8qjFzijV"
+                  },
+                  "content": [
+                    {
+                      "data": {},
+                      "marks": [],
+                      "value": "Tomb Raider 30th Anniversary Lo-Fi Collection",
+                      "nodeType": "text"
+                    }
+                  ],
+                  "nodeType": "hyperlink"
+                },
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": ", created with ",
+                  "nodeType": "text"
+                },
+                {
+                  "data": {
+                    "uri": "https://soundcloud.com/hatorskhick2?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing"
+                  },
+                  "content": [
+                    {
+                      "data": {},
+                      "marks": [],
+                      "value": "ThatNorskChick",
+                      "nodeType": "text"
+                    }
+                  ],
+                  "nodeType": "hyperlink"
+                },
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": " and featuring artwork and animation by ",
+                  "nodeType": "text"
+                },
+                {
+                  "data": { "uri": "https://www.instagram.com/tholiabentz/" },
+                  "content": [
+                    {
+                      "data": {},
+                      "marks": [],
+                      "value": "Tholia",
+                      "nodeType": "text"
+                    }
+                  ],
+                  "nodeType": "hyperlink"
+                },
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": ", was revealed during the Derby event. Read more about the Lo-Fi album and art ",
+                  "nodeType": "text"
+                },
+                {
+                  "data": {
+                    "uri": "https://www.tombraider.com/news/community/tomb-raider-turns-30-celebrate-with-lo-fi-album-and-exclusive-art"
+                  },
+                  "content": [
+                    {
+                      "data": {},
+                      "marks": [],
+                      "value": "here",
+                      "nodeType": "text"
+                    }
+                  ],
+                  "nodeType": "hyperlink"
+                },
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": ". You can also listen ",
+                  "nodeType": "text"
+                },
+                {
+                  "data": {
+                    "uri": "https://open.spotify.com/album/0eOHsD0BSXXdCLPJpSyKVB?si=yxpm-zrXQy6KgfPTHn2-Xw"
+                  },
+                  "content": [
+                    {
+                      "data": {},
+                      "marks": [],
+                      "value": "on Spotify",
+                      "nodeType": "text"
+                    }
+                  ],
+                  "nodeType": "hyperlink"
+                },
+                { "data": {}, "marks": [], "value": ".", "nodeType": "text" }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {
+                "target": {
+                  "metadata": { "tags": [], "concepts": [] },
+                  "sys": {
+                    "space": {
+                      "sys": {
+                        "type": "Link",
+                        "linkType": "Space",
+                        "id": "x77ixfmkpoiv"
+                      }
+                    },
+                    "id": "1mTOr2rcSmKfdG4VJ8w0wI",
+                    "type": "Asset",
+                    "createdAt": "2026-12-09T19:52:36.313Z",
+                    "updatedAt": "2026-12-09T19:52:36.313Z",
+                    "environment": {
+                      "sys": {
+                        "id": "master",
+                        "type": "Link",
+                        "linkType": "Environment"
+                      }
+                    },
+                    "publishedVersion": 2,
+                    "revision": 1,
+                    "locale": "en-US"
+                  },
+                  "fields": {
+                    "title": "TR30 Derby Recap 4",
+                    "file": {
+                      "url": "//images.ctfassets.net/x77ixfmkpoiv/1mTOr2rcSmKfdG4VJ8w0wI/21ceceda9bfbde74d40b36a3ca9a18a2/TR30_Derby_Recap_4.png",
+                      "details": {
+                        "size": 666331,
+                        "image": { "width": 574, "height": 712 }
+                      },
+                      "fileName": "TR30 Derby Recap 4.png",
+                      "contentType": "image/png"
+                    }
+                  }
+                }
+              },
+              "content": [],
+              "nodeType": "embedded-asset-block"
+            },
+            {
+              "data": {},
+              "content": [
+                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {},
+              "content": [
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": "Attendees also received a commemorative print commissioned by Crystal Dynamics and created by Inna Vjuzhanina, featuring Lara Croft’s original 1996 polygonal presentation, as well as her look from the upcoming Tomb Raider: Legacy of Atlantis. Fans could have their prints signed during the event, adding a special touch to an already amazing day.",
+                  "nodeType": "text"
+                }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {},
+              "content": [
+                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {
+                "target": {
+                  "metadata": { "tags": [], "concepts": [] },
+                  "sys": {
+                    "space": {
+                      "sys": {
+                        "type": "Link",
+                        "linkType": "Space",
+                        "id": "x77ixfmkpoiv"
+                      }
+                    },
+                    "id": "1oPx8rtPaDsePsvIgXtD3g",
+                    "type": "Asset",
+                    "createdAt": "2026-12-09T19:52:36.310Z",
+                    "updatedAt": "2026-12-09T19:52:36.310Z",
+                    "environment": {
+                      "sys": {
+                        "id": "master",
+                        "type": "Link",
+                        "linkType": "Environment"
+                      }
+                    },
+                    "publishedVersion": 2,
+                    "revision": 1,
+                    "locale": "en-US"
+                  },
+                  "fields": {
+                    "title": "TR30 Derby Recap 5",
+                    "file": {
+                      "url": "//images.ctfassets.net/x77ixfmkpoiv/1oPx8rtPaDsePsvIgXtD3g/b7c67ce11fd66c46c40be2e81f893fc7/TR30_Derby_Recap_5.jpg",
+                      "details": {
+                        "size": 8978222,
+                        "image": { "width": 2880, "height": 3600 }
+                      },
+                      "fileName": "TR30 Derby Recap 5.jpg",
+                      "contentType": "image/jpeg"
+                    }
+                  }
+                }
+              },
+              "content": [],
+              "nodeType": "embedded-asset-block"
+            },
+            {
+              "data": {},
+              "content": [
+                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {},
+              "content": [
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": "We want to extend a special thank you to ",
+                  "nodeType": "text"
+                },
+                {
+                  "data": {
+                    "uri": "https://www.instagram.com/alixwiltonregan/"
+                  },
+                  "content": [
+                    {
+                      "data": {},
+                      "marks": [],
+                      "value": "Alix Wilton Reagon",
+                      "nodeType": "text"
+                    }
+                  ],
+                  "nodeType": "hyperlink"
+                },
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": " for making the day so memorable. We are also incredibly grateful to the event organizers, participants, and everyone who attended and shared in the 30th Anniversary event at Derby.",
+                  "nodeType": "text"
+                }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {},
+              "content": [
+                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {
+                "target": {
+                  "metadata": { "tags": [], "concepts": [] },
+                  "sys": {
+                    "space": {
+                      "sys": {
+                        "type": "Link",
+                        "linkType": "Space",
+                        "id": "x77ixfmkpoiv"
+                      }
+                    },
+                    "id": "4eY6ZBgqNAKdX7PvVVhoMx",
+                    "type": "Asset",
+                    "createdAt": "2026-12-09T19:52:36.308Z",
+                    "updatedAt": "2026-12-09T19:52:36.308Z",
+                    "environment": {
+                      "sys": {
+                        "id": "master",
+                        "type": "Link",
+                        "linkType": "Environment"
+                      }
+                    },
+                    "publishedVersion": 2,
+                    "revision": 1,
+                    "locale": "en-US"
+                  },
+                  "fields": {
+                    "title": "TR30 Derby Recap 6",
+                    "file": {
+                      "url": "//images.ctfassets.net/x77ixfmkpoiv/4eY6ZBgqNAKdX7PvVVhoMx/6617878c18833c9b82f3c38fe112d744/TR30_Derby_Recap_6.jpg",
+                      "details": {
+                        "size": 6109930,
+                        "image": { "width": 3600, "height": 2400 }
+                      },
+                      "fileName": "TR30 Derby Recap 6.jpg",
+                      "contentType": "image/jpeg"
+                    }
+                  }
+                }
+              },
+              "content": [],
+              "nodeType": "embedded-asset-block"
+            },
+            {
+              "data": {},
+              "content": [
+                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {},
+              "content": [
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": "For more photos and highlights from the Tomb Raider 30",
+                  "nodeType": "text"
+                },
+                {
+                  "data": {},
+                  "marks": [{ "type": "superscript" }],
+                  "value": "th",
+                  "nodeType": "text"
+                },
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": " Anniversary at Derby, visit our ",
+                  "nodeType": "text"
+                },
+                {
+                  "data": {
+                    "uri": "https://www.flickr.com/photos/tombraiderofficialflickr/55656799918/"
+                  },
+                  "content": [
+                    {
+                      "data": {},
+                      "marks": [],
+                      "value": "Flickr album",
+                      "nodeType": "text"
+                    }
+                  ],
+                  "nodeType": "hyperlink"
+                },
+                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
+              ],
+              "nodeType": "paragraph"
+            },
+            {
+              "data": {},
+              "content": [
+                {
+                  "data": {},
+                  "marks": [],
+                  "value": "Photography by ",
+                  "nodeType": "text"
+                },
+                {
+                  "data": { "uri": "https://www.brianaedwards.com/" },
+                  "content": [
+                    {
+                      "data": {},
+                      "marks": [],
+                      "value": "Briana Edwards",
+                      "nodeType": "text"
+                    }
+                  ],
+                  "nodeType": "hyperlink"
+                },
+                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
+              ],
+              "nodeType": "paragraph"
+            }
+          ],
+          "nodeType": "document"
+        },
+        "publishDate": "2026-12-09",
+        "hideSocialSharingButtons": false,
+        "sysUpdatedAt": "2026-12-09T22:02:14.162Z"
+      },
+      {
         "title": "Tomb Raider Turns 30! Celebrate with Lo-fi Album & Exclusive Art",
         "slug": "tomb-raider-turns-30-celebrate-with-lo-fi-album-and-exclusive-art",
         "isLatestNews": true,
@@ -12115,343 +13224,6 @@
         "publishDate": "2026-06-02",
         "hideSocialSharingButtons": false,
         "sysUpdatedAt": "2026-06-02T22:15:59.966Z"
-      },
-      {
-        "title": "Tomb Raider: Legend Turns 20 — Celebrating 20 Years with Uncovered Early Gameplay",
-        "slug": "tomb-raider-legend-turns-20-celebrating-20-years-with-uncovered-early",
-        "isLatestNews": true,
-        "isFeatured": false,
-        "shouldOnlyDisplayInAccount": false,
-        "category": {
-          "metadata": { "tags": [], "concepts": [] },
-          "sys": {
-            "space": {
-              "sys": {
-                "type": "Link",
-                "linkType": "Space",
-                "id": "x77ixfmkpoiv"
-              }
-            },
-            "id": "6KPfjWiWrWki8YH0wFTKoZ",
-            "type": "Entry",
-            "createdAt": "2023-09-15T16:14:47.775Z",
-            "updatedAt": "2024-02-05T18:36:21.395Z",
-            "environment": {
-              "sys": {
-                "id": "master",
-                "type": "Link",
-                "linkType": "Environment"
-              }
-            },
-            "publishedVersion": 8,
-            "revision": 4,
-            "contentType": {
-              "sys": {
-                "type": "Link",
-                "linkType": "ContentType",
-                "id": "articleCategories"
-              }
-            },
-            "locale": "en-US"
-          },
-          "fields": {
-            "name": "Video Games",
-            "slug": "video-games",
-            "order": 10
-          }
-        },
-        "tags": [
-          {
-            "metadata": { "tags": [], "concepts": [] },
-            "sys": {
-              "space": {
-                "sys": {
-                  "type": "Link",
-                  "linkType": "Space",
-                  "id": "x77ixfmkpoiv"
-                }
-              },
-              "id": "MOjaAJI7tftAKO7eH2TMl",
-              "type": "Entry",
-              "createdAt": "2023-09-15T19:29:29.703Z",
-              "updatedAt": "2024-02-08T00:34:16.791Z",
-              "environment": {
-                "sys": {
-                  "id": "master",
-                  "type": "Link",
-                  "linkType": "Environment"
-                }
-              },
-              "publishedVersion": 5,
-              "revision": 2,
-              "contentType": {
-                "sys": {
-                  "type": "Link",
-                  "linkType": "ContentType",
-                  "id": "articleTags"
-                }
-              },
-              "locale": "en-US"
-            },
-            "fields": {
-              "name": "Tomb Raider: Legend",
-              "category": {
-                "metadata": { "tags": [], "concepts": [] },
-                "sys": {
-                  "space": {
-                    "sys": {
-                      "type": "Link",
-                      "linkType": "Space",
-                      "id": "x77ixfmkpoiv"
-                    }
-                  },
-                  "id": "6KPfjWiWrWki8YH0wFTKoZ",
-                  "type": "Entry",
-                  "createdAt": "2023-09-15T16:14:47.775Z",
-                  "updatedAt": "2024-02-05T18:36:21.395Z",
-                  "environment": {
-                    "sys": {
-                      "id": "master",
-                      "type": "Link",
-                      "linkType": "Environment"
-                    }
-                  },
-                  "publishedVersion": 8,
-                  "revision": 4,
-                  "contentType": {
-                    "sys": {
-                      "type": "Link",
-                      "linkType": "ContentType",
-                      "id": "articleCategories"
-                    }
-                  },
-                  "locale": "en-US"
-                },
-                "fields": {
-                  "name": "Video Games",
-                  "slug": "video-games",
-                  "order": 10
-                }
-              }
-            }
-          }
-        ],
-        "headerImage": {
-          "metadata": { "tags": [], "concepts": [] },
-          "sys": {
-            "space": {
-              "sys": {
-                "type": "Link",
-                "linkType": "Space",
-                "id": "x77ixfmkpoiv"
-              }
-            },
-            "id": "260G8XfBNDYRKVoAuqAWGc",
-            "type": "Asset",
-            "createdAt": "2026-04-06T21:38:50.283Z",
-            "updatedAt": "2026-05-22T20:29:00.241Z",
-            "environment": {
-              "sys": {
-                "id": "master",
-                "type": "Link",
-                "linkType": "Environment"
-              }
-            },
-            "publishedVersion": 5,
-            "revision": 2,
-            "locale": "en-US"
-          },
-          "fields": {
-            "title": "Editorial Legend Turns 20 Header",
-            "description": "Promotional image featuring Lara Croft from Tomb Raider: Legend climbing with both arms raised inside a dimly lit environment. Lara wears a black sleeveless top, fingerless gloves, and dark sunglasses, with holstered gear visible at her sides. The image appears as a low-resolution in-game screenshot framed by a gold border on a textured brown background. To the right are the “Lara Croft Tomb Raider: Legend” logo and a gold “30 Tomb Raider” anniversary emblem.",
-            "file": {
-              "url": "//images.ctfassets.net/x77ixfmkpoiv/260G8XfBNDYRKVoAuqAWGc/822c2a3a6f30317c9edc0db2e48dd573/Editorial_Legend_Turns_20_Header.png",
-              "details": {
-                "size": 1890791,
-                "image": { "width": 1440, "height": 960 }
-              },
-              "fileName": "Editorial_Legend_Turns_20_Header.png",
-              "contentType": "image/png"
-            }
-          }
-        },
-        "socialMediaShareDescription": "Tomb Raider: Legend Turns 20 — Celebrating 20 Years with Uncovered Early Gameplay",
-        "body": {
-          "data": {},
-          "content": [
-            {
-              "data": {},
-              "content": [
-                {
-                  "data": {},
-                  "marks": [],
-                  "value": "Tomb Raider: Legend turns 20 today! ",
-                  "nodeType": "text"
-                }
-              ],
-              "nodeType": "paragraph"
-            },
-            {
-              "data": {},
-              "content": [
-                {
-                  "data": {},
-                  "marks": [],
-                  "value": "To celebrate this round anniversary, we uncovered an ancient artefact for all digital archaeologists in the Tomb Raider community; a never-before-seen early development playthrough footage of a level from ",
-                  "nodeType": "text"
-                },
-                {
-                  "data": {},
-                  "marks": [{ "type": "italic" }],
-                  "value": "Tomb Raider: Legend",
-                  "nodeType": "text"
-                },
-                { "data": {}, "marks": [], "value": ". ", "nodeType": "text" }
-              ],
-              "nodeType": "paragraph"
-            },
-            {
-              "data": {},
-              "content": [
-                {
-                  "data": {},
-                  "marks": [],
-                  "value": "At the beginning of development, Crystal Dynamics created their own version of the ",
-                  "nodeType": "text"
-                },
-                {
-                  "data": {
-                    "uri": "https://youtu.be/QA0tgHoUPNM?si=bmUpj8Fb_YMcqJ7V"
-                  },
-                  "content": [
-                    {
-                      "data": {},
-                      "marks": [{ "type": "underline" }],
-                      "value": "Lara Croft model from ",
-                      "nodeType": "text"
-                    },
-                    {
-                      "data": {},
-                      "marks": [{ "type": "underline" }, { "type": "italic" }],
-                      "value": "Tomb Raider: The Angel of Darkness",
-                      "nodeType": "text"
-                    }
-                  ],
-                  "nodeType": "hyperlink"
-                },
-                {
-                  "data": {},
-                  "marks": [],
-                  "value": " with the intention of keeping the iconic aspects of her character",
-                  "nodeType": "text"
-                },
-                {
-                  "data": {},
-                  "marks": [{ "type": "italic" }],
-                  "value": ". ",
-                  "nodeType": "text"
-                },
-                {
-                  "data": {},
-                  "marks": [],
-                  "value": "This model was used as the base model for early concept art and gameplay testing before Toby Gard joined the team and played a major role in Lara’s redesign along with character artist Kam Yu. That is why the ",
-                  "nodeType": "text"
-                },
-                {
-                  "data": {},
-                  "marks": [{ "type": "italic" }],
-                  "value": "Angel of Darkness",
-                  "nodeType": "text"
-                },
-                {
-                  "data": {},
-                  "marks": [],
-                  "value": " model appears in this video playthrough. ",
-                  "nodeType": "text"
-                }
-              ],
-              "nodeType": "paragraph"
-            },
-            {
-              "data": {},
-              "content": [
-                {
-                  "data": {},
-                  "marks": [],
-                  "value": "The level opens with Lara leaping from a helicopter into a warzone territory, searching for a map hidden inside a temple. This level represents an early version of what would later become the Bolivia level. ",
-                  "nodeType": "text"
-                }
-              ],
-              "nodeType": "paragraph"
-            },
-            {
-              "data": {
-                "target": {
-                  "metadata": { "tags": [], "concepts": [] },
-                  "sys": {
-                    "space": {
-                      "sys": {
-                        "type": "Link",
-                        "linkType": "Space",
-                        "id": "x77ixfmkpoiv"
-                      }
-                    },
-                    "id": "3TBJzEHq1ilUCQ9zMxSGlO",
-                    "type": "Entry",
-                    "createdAt": "2026-04-06T21:44:00.442Z",
-                    "updatedAt": "2026-04-06T21:46:33.139Z",
-                    "environment": {
-                      "sys": {
-                        "id": "master",
-                        "type": "Link",
-                        "linkType": "Environment"
-                      }
-                    },
-                    "publishedVersion": 10,
-                    "revision": 3,
-                    "contentType": {
-                      "sys": {
-                        "type": "Link",
-                        "linkType": "ContentType",
-                        "id": "embeddedHtml"
-                      }
-                    },
-                    "locale": "en-US"
-                  },
-                  "fields": {
-                    "contentfulName": "Tomb Raider Legend - Early Gameplay Demo",
-                    "html": "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube-nocookie.com/embed/jeM36NFBLYA?si=DpCY5kUpm3JPGm9A\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
-                  }
-                }
-              },
-              "content": [],
-              "nodeType": "embedded-entry-block"
-            },
-            {
-              "data": {},
-              "content": [
-                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
-              ],
-              "nodeType": "paragraph"
-            },
-            {
-              "data": {},
-              "content": [
-                {
-                  "data": {},
-                  "marks": [],
-                  "value": "We hope you enjoy this uncovered part of the franchise’s history as we also celebrate 30 years of Tomb Raider. ",
-                  "nodeType": "text"
-                }
-              ],
-              "nodeType": "paragraph"
-            }
-          ],
-          "nodeType": "document"
-        },
-        "publishDate": "2026-04-07",
-        "hideSocialSharingButtons": false,
-        "sysUpdatedAt": "2026-04-07T17:00:11.103Z"
       }
     ],
     "products": [
