@@ -299,57 +299,59 @@
         },
         "socialMediaShareDescription": "Celebrating 30 years of Tomb Raider at Derby",
         "body": {
+          "nodeType": "document",
           "data": {},
           "content": [
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
                 {
-                  "data": {},
-                  "marks": [],
+                  "nodeType": "text",
                   "value": "Thirty years of Tomb Raider brought us back to where it all began: Derby, UK!",
-                  "nodeType": "text"
+                  "marks": [],
+                  "data": {}
                 }
-              ],
-              "nodeType": "paragraph"
+              ]
             },
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
                 {
-                  "data": {},
-                  "marks": [],
+                  "nodeType": "text",
                   "value": "Organized by longtime community member Luke Earle and held at the Derby QUAD theatre, the Tomb Raider 30",
-                  "nodeType": "text"
-                },
-                {
-                  "data": {},
-                  "marks": [{ "type": "superscript" }],
-                  "value": "th",
-                  "nodeType": "text"
-                },
-                {
-                  "data": {},
                   "marks": [],
+                  "data": {}
+                },
+                {
+                  "nodeType": "text",
+                  "value": "th",
+                  "marks": [{ "type": "superscript" }],
+                  "data": {}
+                },
+                {
+                  "nodeType": "text",
                   "value": " Anniversary at Derby event brought together fans, creators, and developers from both Core Design and Crystal Dynamics, to look back on three decades of Tomb Raider.",
-                  "nodeType": "text"
+                  "marks": [],
+                  "data": {}
                 }
-              ],
-              "nodeType": "paragraph"
+              ]
             },
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
                 {
-                  "data": {},
-                  "marks": [],
+                  "nodeType": "text",
                   "value": "The day was filled with memorable conversations, familiar faces, and plenty of moments worth capturing, from incredible cosplayers bringing beloved characters like Winston to life to fans lining up for signings. It was wonderful to see the community sharing stories and connecting over fond memories of Tomb Raider and the many versions of Lara over thirty years.",
-                  "nodeType": "text"
+                  "marks": [],
+                  "data": {}
                 }
-              ],
-              "nodeType": "paragraph"
+              ]
             },
             {
+              "nodeType": "embedded-asset-block",
               "data": {
                 "target": {
                   "metadata": { "tags": [], "concepts": [] },
@@ -390,29 +392,29 @@
                   }
                 }
               },
-              "content": [],
-              "nodeType": "embedded-asset-block"
+              "content": []
             },
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
-                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
-              ],
-              "nodeType": "paragraph"
+                { "nodeType": "text", "value": "", "marks": [], "data": {} }
+              ]
             },
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
                 {
-                  "data": {},
-                  "marks": [],
+                  "nodeType": "text",
                   "value": "Attendees also heard from special guests during panels led by Meagan Marie. You can watch the panels below.",
-                  "nodeType": "text"
+                  "marks": [],
+                  "data": {}
                 }
-              ],
-              "nodeType": "paragraph"
+              ]
             },
             {
+              "nodeType": "embedded-entry-block",
               "data": {
                 "target": {
                   "metadata": { "tags": [], "concepts": [] },
@@ -452,17 +454,17 @@
                   }
                 }
               },
-              "content": [],
-              "nodeType": "embedded-entry-block"
+              "content": []
             },
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
-                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
-              ],
-              "nodeType": "paragraph"
+                { "nodeType": "text", "value": "", "marks": [], "data": {} }
+              ]
             },
             {
+              "nodeType": "embedded-entry-block",
               "data": {
                 "target": {
                   "metadata": { "tags": [], "concepts": [] },
@@ -502,60 +504,60 @@
                   }
                 }
               },
-              "content": [],
-              "nodeType": "embedded-entry-block"
+              "content": []
             },
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
-                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
-              ],
-              "nodeType": "paragraph"
+                { "nodeType": "text", "value": "", "marks": [], "data": {} }
+              ]
             },
             {
+              "nodeType": "heading-3",
               "data": {},
               "content": [
                 {
-                  "data": {},
-                  "marks": [],
+                  "nodeType": "text",
                   "value": "Bringing Lara Home",
-                  "nodeType": "text"
+                  "marks": [],
+                  "data": {}
                 }
-              ],
-              "nodeType": "heading-3"
+              ]
             },
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
                 {
-                  "data": {},
-                  "marks": [],
+                  "nodeType": "text",
                   "value": "Luke also led the \"Bring Lara Croft Home: A Statue for Derby\" crowdfunding campaign, with Crystal Dynamics participating as a Lead Sponsor. The nine-foot statue was temporarily displayed at the Museum of Making during the anniversary weekend before moving to its permanent home at Derby Market Hall.",
-                  "nodeType": "text"
+                  "marks": [],
+                  "data": {}
                 }
-              ],
-              "nodeType": "paragraph"
+              ]
             },
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
                 {
-                  "data": {},
-                  "marks": [],
+                  "nodeType": "text",
                   "value": "Original Core Design level designer Heather Stevens unveiled the statue alongside Councilor Nadine Peatfield, Leader of Derby City Council, welcoming Lara home to the city where her story began.",
-                  "nodeType": "text"
+                  "marks": [],
+                  "data": {}
                 }
-              ],
-              "nodeType": "paragraph"
+              ]
             },
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
-                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
-              ],
-              "nodeType": "paragraph"
+                { "nodeType": "text", "value": "", "marks": [], "data": {} }
+              ]
             },
             {
+              "nodeType": "embedded-asset-block",
               "data": {
                 "target": {
                   "metadata": { "tags": [], "concepts": [] },
@@ -596,71 +598,82 @@
                   }
                 }
               },
-              "content": [],
-              "nodeType": "embedded-asset-block"
+              "content": []
             },
             {
-              "data": {},
-              "content": [
-                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
-              ],
-              "nodeType": "paragraph"
-            },
-            {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
                 {
-                  "data": {},
+                  "nodeType": "text",
+                  "value": "Photo by ",
                   "marks": [],
-                  "value": "Visitors of Derby can also see ",
-                  "nodeType": "text"
+                  "data": {}
                 },
                 {
+                  "nodeType": "text",
+                  "value": "Penguin PR ",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Visitors of Derby can also see ",
+                  "marks": [],
+                  "data": {}
+                },
+                {
+                  "nodeType": "hyperlink",
                   "data": {
                     "uri": "https://derbymuseums.org/event/lara-croft-30-years-on-from-derby-to-global-icon"
                   },
                   "content": [
                     {
-                      "data": {},
-                      "marks": [],
+                      "nodeType": "text",
                       "value": "Lara Croft: 30 Years On – From Derby to Global Icon",
-                      "nodeType": "text"
+                      "marks": [],
+                      "data": {}
                     }
-                  ],
-                  "nodeType": "hyperlink"
+                  ]
                 },
                 {
-                  "data": {},
-                  "marks": [],
+                  "nodeType": "text",
                   "value": " at Pickford's House. Crystal Dynamics contributed to the exhibition, which takes fans through Tomb Raider's history with memorabilia, collectibles, and interactive displays. After more than 10,000 visitors, the ",
-                  "nodeType": "text"
+                  "marks": [],
+                  "data": {}
                 },
                 {
+                  "nodeType": "hyperlink",
                   "data": {
                     "uri": "https://derbymuseums.org/news/record-breaking-success-prompts-museum-to-extend-derbys-tomb-raider-exhibition"
                   },
                   "content": [
                     {
-                      "data": {},
-                      "marks": [],
+                      "nodeType": "text",
                       "value": "exhibit has been extended through July 31, 2027",
-                      "nodeType": "text"
+                      "marks": [],
+                      "data": {}
                     }
-                  ],
-                  "nodeType": "hyperlink"
+                  ]
                 },
-                { "data": {}, "marks": [], "value": "!", "nodeType": "text" }
-              ],
-              "nodeType": "paragraph"
+                { "nodeType": "text", "value": "!", "marks": [], "data": {} }
+              ]
             },
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
-                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
-              ],
-              "nodeType": "paragraph"
+                { "nodeType": "text", "value": "", "marks": [], "data": {} }
+              ]
             },
             {
+              "nodeType": "embedded-asset-block",
               "data": {
                 "target": {
                   "metadata": { "tags": [], "concepts": [] },
@@ -701,134 +714,134 @@
                   }
                 }
               },
-              "content": [],
-              "nodeType": "embedded-asset-block"
+              "content": []
             },
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
-                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
-              ],
-              "nodeType": "paragraph"
+                { "nodeType": "text", "value": "", "marks": [], "data": {} }
+              ]
             },
             {
+              "nodeType": "heading-3",
               "data": {},
               "content": [
                 {
-                  "data": {},
-                  "marks": [],
+                  "nodeType": "text",
                   "value": "Created with the Community",
-                  "nodeType": "text"
+                  "marks": [],
+                  "data": {}
                 }
-              ],
-              "nodeType": "heading-3"
+              ]
             },
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
                 {
-                  "data": {},
-                  "marks": [],
+                  "nodeType": "text",
                   "value": "TR30 also gave us another opportunity to collaborate directly with talented members of the Tomb Raider community. The ",
-                  "nodeType": "text"
+                  "marks": [],
+                  "data": {}
                 },
                 {
+                  "nodeType": "hyperlink",
                   "data": {
                     "uri": "https://youtu.be/dS_he2Cp8FM?si=PRT9XFha8qjFzijV"
                   },
                   "content": [
                     {
-                      "data": {},
-                      "marks": [],
+                      "nodeType": "text",
                       "value": "Tomb Raider 30th Anniversary Lo-Fi Collection",
-                      "nodeType": "text"
+                      "marks": [],
+                      "data": {}
                     }
-                  ],
-                  "nodeType": "hyperlink"
+                  ]
                 },
                 {
-                  "data": {},
-                  "marks": [],
+                  "nodeType": "text",
                   "value": ", created with ",
-                  "nodeType": "text"
+                  "marks": [],
+                  "data": {}
                 },
                 {
+                  "nodeType": "hyperlink",
                   "data": {
                     "uri": "https://soundcloud.com/hatorskhick2?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing"
                   },
                   "content": [
                     {
-                      "data": {},
-                      "marks": [],
+                      "nodeType": "text",
                       "value": "ThatNorskChick",
-                      "nodeType": "text"
+                      "marks": [],
+                      "data": {}
                     }
-                  ],
-                  "nodeType": "hyperlink"
+                  ]
                 },
                 {
-                  "data": {},
-                  "marks": [],
+                  "nodeType": "text",
                   "value": " and featuring artwork and animation by ",
-                  "nodeType": "text"
+                  "marks": [],
+                  "data": {}
                 },
                 {
+                  "nodeType": "hyperlink",
                   "data": { "uri": "https://www.instagram.com/tholiabentz/" },
                   "content": [
                     {
-                      "data": {},
-                      "marks": [],
+                      "nodeType": "text",
                       "value": "Tholia",
-                      "nodeType": "text"
+                      "marks": [],
+                      "data": {}
                     }
-                  ],
-                  "nodeType": "hyperlink"
+                  ]
                 },
                 {
-                  "data": {},
-                  "marks": [],
+                  "nodeType": "text",
                   "value": ", was revealed during the Derby event. Read more about the Lo-Fi album and art ",
-                  "nodeType": "text"
+                  "marks": [],
+                  "data": {}
                 },
                 {
+                  "nodeType": "hyperlink",
                   "data": {
                     "uri": "https://www.tombraider.com/news/community/tomb-raider-turns-30-celebrate-with-lo-fi-album-and-exclusive-art"
                   },
                   "content": [
                     {
-                      "data": {},
-                      "marks": [],
+                      "nodeType": "text",
                       "value": "here",
-                      "nodeType": "text"
+                      "marks": [],
+                      "data": {}
                     }
-                  ],
-                  "nodeType": "hyperlink"
+                  ]
                 },
                 {
-                  "data": {},
-                  "marks": [],
+                  "nodeType": "text",
                   "value": ". You can also listen ",
-                  "nodeType": "text"
+                  "marks": [],
+                  "data": {}
                 },
                 {
+                  "nodeType": "hyperlink",
                   "data": {
                     "uri": "https://open.spotify.com/album/0eOHsD0BSXXdCLPJpSyKVB?si=yxpm-zrXQy6KgfPTHn2-Xw"
                   },
                   "content": [
                     {
-                      "data": {},
-                      "marks": [],
+                      "nodeType": "text",
                       "value": "on Spotify",
-                      "nodeType": "text"
+                      "marks": [],
+                      "data": {}
                     }
-                  ],
-                  "nodeType": "hyperlink"
+                  ]
                 },
-                { "data": {}, "marks": [], "value": ".", "nodeType": "text" }
-              ],
-              "nodeType": "paragraph"
+                { "nodeType": "text", "value": ".", "marks": [], "data": {} }
+              ]
             },
             {
+              "nodeType": "embedded-asset-block",
               "data": {
                 "target": {
                   "metadata": { "tags": [], "concepts": [] },
@@ -869,36 +882,36 @@
                   }
                 }
               },
-              "content": [],
-              "nodeType": "embedded-asset-block"
+              "content": []
             },
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
-                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
-              ],
-              "nodeType": "paragraph"
+                { "nodeType": "text", "value": "", "marks": [], "data": {} }
+              ]
             },
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
                 {
-                  "data": {},
-                  "marks": [],
+                  "nodeType": "text",
                   "value": "Attendees also received a commemorative print commissioned by Crystal Dynamics and created by Inna Vjuzhanina, featuring Lara Croft’s original 1996 polygonal presentation, as well as her look from the upcoming Tomb Raider: Legacy of Atlantis. Fans could have their prints signed during the event, adding a special touch to an already amazing day.",
-                  "nodeType": "text"
+                  "marks": [],
+                  "data": {}
                 }
-              ],
-              "nodeType": "paragraph"
+              ]
             },
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
-                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
-              ],
-              "nodeType": "paragraph"
+                { "nodeType": "text", "value": "", "marks": [], "data": {} }
+              ]
             },
             {
+              "nodeType": "embedded-asset-block",
               "data": {
                 "target": {
                   "metadata": { "tags": [], "concepts": [] },
@@ -939,56 +952,56 @@
                   }
                 }
               },
-              "content": [],
-              "nodeType": "embedded-asset-block"
+              "content": []
             },
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
-                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
-              ],
-              "nodeType": "paragraph"
+                { "nodeType": "text", "value": "", "marks": [], "data": {} }
+              ]
             },
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
                 {
-                  "data": {},
-                  "marks": [],
+                  "nodeType": "text",
                   "value": "We want to extend a special thank you to ",
-                  "nodeType": "text"
+                  "marks": [],
+                  "data": {}
                 },
                 {
+                  "nodeType": "hyperlink",
                   "data": {
                     "uri": "https://www.instagram.com/alixwiltonregan/"
                   },
                   "content": [
                     {
-                      "data": {},
-                      "marks": [],
+                      "nodeType": "text",
                       "value": "Alix Wilton Reagon",
-                      "nodeType": "text"
+                      "marks": [],
+                      "data": {}
                     }
-                  ],
-                  "nodeType": "hyperlink"
+                  ]
                 },
                 {
-                  "data": {},
-                  "marks": [],
+                  "nodeType": "text",
                   "value": " for making the day so memorable. We are also incredibly grateful to the event organizers, participants, and everyone who attended and shared in the 30th Anniversary event at Derby.",
-                  "nodeType": "text"
+                  "marks": [],
+                  "data": {}
                 }
-              ],
-              "nodeType": "paragraph"
+              ]
             },
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
-                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
-              ],
-              "nodeType": "paragraph"
+                { "nodeType": "text", "value": "", "marks": [], "data": {} }
+              ]
             },
             {
+              "nodeType": "embedded-asset-block",
               "data": {
                 "target": {
                   "metadata": { "tags": [], "concepts": [] },
@@ -1029,86 +1042,84 @@
                   }
                 }
               },
-              "content": [],
-              "nodeType": "embedded-asset-block"
+              "content": []
             },
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
-                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
-              ],
-              "nodeType": "paragraph"
+                { "nodeType": "text", "value": "", "marks": [], "data": {} }
+              ]
             },
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
                 {
-                  "data": {},
-                  "marks": [],
+                  "nodeType": "text",
                   "value": "For more photos and highlights from the Tomb Raider 30",
-                  "nodeType": "text"
-                },
-                {
-                  "data": {},
-                  "marks": [{ "type": "superscript" }],
-                  "value": "th",
-                  "nodeType": "text"
-                },
-                {
-                  "data": {},
                   "marks": [],
-                  "value": " Anniversary at Derby, visit our ",
-                  "nodeType": "text"
+                  "data": {}
                 },
                 {
+                  "nodeType": "text",
+                  "value": "th",
+                  "marks": [{ "type": "superscript" }],
+                  "data": {}
+                },
+                {
+                  "nodeType": "text",
+                  "value": " Anniversary at Derby, visit our ",
+                  "marks": [],
+                  "data": {}
+                },
+                {
+                  "nodeType": "hyperlink",
                   "data": {
                     "uri": "https://www.flickr.com/photos/tombraiderofficialflickr/55656799918/"
                   },
                   "content": [
                     {
-                      "data": {},
-                      "marks": [],
+                      "nodeType": "text",
                       "value": "Flickr album",
-                      "nodeType": "text"
+                      "marks": [],
+                      "data": {}
                     }
-                  ],
-                  "nodeType": "hyperlink"
+                  ]
                 },
-                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
-              ],
-              "nodeType": "paragraph"
+                { "nodeType": "text", "value": "", "marks": [], "data": {} }
+              ]
             },
             {
+              "nodeType": "paragraph",
               "data": {},
               "content": [
                 {
-                  "data": {},
-                  "marks": [],
+                  "nodeType": "text",
                   "value": "Photography by ",
-                  "nodeType": "text"
+                  "marks": [],
+                  "data": {}
                 },
                 {
+                  "nodeType": "hyperlink",
                   "data": { "uri": "https://www.brianaedwards.com/" },
                   "content": [
                     {
-                      "data": {},
-                      "marks": [],
+                      "nodeType": "text",
                       "value": "Briana Edwards",
-                      "nodeType": "text"
+                      "marks": [],
+                      "data": {}
                     }
-                  ],
-                  "nodeType": "hyperlink"
+                  ]
                 },
-                { "data": {}, "marks": [], "value": "", "nodeType": "text" }
-              ],
-              "nodeType": "paragraph"
+                { "nodeType": "text", "value": "", "marks": [], "data": {} }
+              ]
             }
-          ],
-          "nodeType": "document"
+          ]
         },
         "publishDate": "2026-12-09",
         "hideSocialSharingButtons": false,
-        "sysUpdatedAt": "2026-12-09T22:02:14.162Z"
+        "sysUpdatedAt": "2026-12-11T21:43:37.048Z"
       },
       {
         "title": "Tomb Raider Turns 30! Celebrate with Lo-fi Album & Exclusive Art",
